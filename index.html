@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Marketing — A Complete Project in 3D</title>
+<meta name="description" content="An interactive 3D guide to digital marketing: the funnel, every major channel, a 90-day strategy, KPIs with an ROI calculator, budget planning and a sample campaign.">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="loader"><div class="ring"></div><p>Loading 3D experience…</p></div>
+
+<header class="topbar">
+  <a href="#hero" class="logo"><span class="dot"></span>DigitalMarketing<b>3D</b></a>
+  <nav id="topnav">
+    <a href="#funnel">Funnel</a><a href="#channels">Channels</a><a href="#strategy">Strategy</a><a href="#kpis">KPIs</a><a href="#budget">Budget</a><a href="#campaign">Campaign</a>
+  </nav>
+</header>
+<div id="progress"><span></span></div>
+<ol id="dots" aria-label="Sections"></ol>
+
+<main>
+  <!-- 0 HERO -->
+  <section id="hero" class="stage hero" data-station="0">
+    <div class="panel center">
+      <p class="eyebrow">Complete project · Interactive 3D guide</p>
+      <h1>Digital Marketing,<br><span class="grad">explained in 3D</span></h1>
+      <p class="lead">How a business finds customers online — from the first impression to a loyal, repeat buyer. Scroll to fly through the funnel, every major channel, a 90-day strategy, the numbers that matter, a budget plan and a real-style campaign.</p>
+      <div class="cta-row"><a class="btn" href="#funnel">Start the journey ↓</a><a class="btn ghost" href="#kpis">Try the ROI calculator</a></div>
+      <ul class="hero-stats">
+        <li><b>9</b><span>channels</span></li><li><b>5</b><span>funnel stages</span></li><li><b>90</b><span>day roadmap</span></li><li><b>10</b><span>core KPIs</span></li>
+      </ul>
+    </div>
+    <div class="scroll-hint">scroll</div>
+  </section>
+
+  <!-- 1 WHAT IS DM -->
+  <section id="what" class="stage" data-station="1">
+    <div class="panel left">
+      <p class="eyebrow">01 · Foundations</p>
+      <h2>What is digital marketing?</h2>
+      <p>Digital marketing is promoting a brand, product or service through online channels — search engines, social media, email, websites, video and messaging apps — to reach the right people, at the right moment, and turn them into customers.</p>
+      <div class="grid2">
+        <div class="mini"><h4>🎯 Precise targeting</h4><p>Reach people by location, age, interests, intent and behaviour — not just everyone.</p></div>
+        <div class="mini"><h4>📊 Fully measurable</h4><p>Every click, lead and sale can be tracked, so money moves to what works.</p></div>
+        <div class="mini"><h4>💸 Any budget</h4><p>Start with ₹500/day and scale up as results come in.</p></div>
+        <div class="mini"><h4>⚡ Real-time</h4><p>Launch, test and change campaigns in hours, not months.</p></div>
+      </div>
+      <h3>Owned · Earned · Paid media</h3>
+      <ul class="tags"><li><b>Owned</b> website, blog, email list, social pages</li><li><b>Earned</b> reviews, shares, press, word of mouth</li><li><b>Paid</b> Google Ads, Meta Ads, sponsored content</li></ul>
+    </div>
+  </section>
+
+  <!-- 2 FUNNEL -->
+  <section id="funnel" class="stage" data-station="2">
+    <div class="panel right">
+      <p class="eyebrow">02 · The customer journey</p>
+      <h2>The marketing funnel</h2>
+      <p>Thousands of people enter at the top; a few become customers, and the best become fans. Each stage needs a different message and a different channel.</p>
+      <ol class="funnel-list">
+        <li style="--c:#7c5cff"><b>Awareness</b><span>They discover you exist.</span><em>Reels, YouTube, display ads, SEO blogs, influencers · KPI: reach, impressions</em></li>
+        <li style="--c:#4f8bff"><b>Interest</b><span>They start paying attention.</span><em>Useful content, carousels, webinars · KPI: engagement, CTR, time on site</em></li>
+        <li style="--c:#18c3e6"><b>Consideration</b><span>They compare you with others.</span><em>Reviews, case studies, retargeting, demos · KPI: leads, cost per lead</em></li>
+        <li style="--c:#22d39a"><b>Conversion</b><span>They buy or sign up.</span><em>Offers, landing pages, WhatsApp follow-up · KPI: conversion rate, CPA, ROAS</em></li>
+        <li style="--c:#ffc247"><b>Loyalty & advocacy</b><span>They return and recommend you.</span><em>Email, loyalty offers, referrals · KPI: repeat rate, LTV, NPS</em></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3 CHANNELS -->
+  <section id="channels" class="stage tall" data-station="3">
+    <div class="panel left wide">
+      <p class="eyebrow">03 · The toolkit</p>
+      <h2>Nine channels, one system</h2>
+      <p>The 3D ring shows every channel. Hover or tap a card to light it up.</p>
+      <div class="cards" id="channelCards">
+        <article data-ch="0"><h4>🔍 SEO</h4><p>Rank on Google for searches your customers already make. Keyword research, on-page optimisation, technical health, backlinks, Google Business Profile for local search.</p><small>Slow to start, free traffic for years · KPI: rankings, organic traffic</small></article>
+        <article data-ch="1"><h4>💰 Search ads (SEM / PPC)</h4><p>Google Ads shows your ad the moment someone searches with buying intent. You pay per click and control budget, keywords and locations.</p><small>Fast, high-intent · KPI: CPC, conversion rate, ROAS</small></article>
+        <article data-ch="2"><h4>📱 Social media marketing</h4><p>Instagram, Facebook, LinkedIn, X — organic posts build community; Meta and LinkedIn ads target by interests, demographics and lookalikes.</p><small>Awareness + demand creation · KPI: reach, engagement, CPL</small></article>
+        <article data-ch="3"><h4>✍️ Content marketing</h4><p>Blogs, guides, carousels and case studies that answer real questions. Content feeds SEO, social and email at the same time.</p><small>Builds trust · KPI: traffic, time on page, leads</small></article>
+        <article data-ch="4"><h4>📧 Email marketing</h4><p>Welcome series, newsletters, abandoned-cart and win-back emails to people who opted in. The channel you fully own.</p><small>Cheapest repeat sales · KPI: open rate, CTR, revenue/email</small></article>
+        <article data-ch="5"><h4>🎬 Video & YouTube</h4><p>Reels, Shorts and long-form video explain products and build personality. YouTube is also the second-largest search engine.</p><small>Highest attention · KPI: views, watch time, subscribers</small></article>
+        <article data-ch="6"><h4>🤝 Influencer marketing</h4><p>Creators your audience already trusts introduce your brand. Micro-influencers (10k–100k) often give the best engagement for the cost.</p><small>Borrowed trust · KPI: reach, promo-code sales</small></article>
+        <article data-ch="7"><h4>🔗 Affiliate marketing</h4><p>Partners promote you and earn a commission only when a sale happens — pay for results, not for attention.</p><small>Performance-based · KPI: sales, commission cost</small></article>
+        <article data-ch="8"><h4>💬 WhatsApp & SMS</h4><p>Broadcasts, catalogues, order updates and one-to-one chat via the WhatsApp Business app or API — very strong in India.</p><small>Very high open rates · KPI: replies, orders</small></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 STRATEGY -->
+  <section id="strategy" class="stage" data-station="4">
+    <div class="panel right">
+      <p class="eyebrow">04 · The plan</p>
+      <h2>A 90-day strategy</h2>
+      <p>A simple framework: <b>Research → Build → Launch → Optimise → Scale</b>. Each phase ends with a clear checkpoint.</p>
+      <div class="timeline">
+        <div><span>Days 1–15</span><h4>Research & foundations</h4><p>Define goals (SMART), buyer personas, competitor audit, keyword research, brand voice. Set up GA4, Meta Pixel, Search Console, Google Business Profile.</p></div>
+        <div><span>Days 16–30</span><h4>Build assets</h4><p>Fast landing page, lead magnet, 30-day content calendar, ad creatives (3 hooks × 3 formats), email welcome series, WhatsApp catalogue.</p></div>
+        <div><span>Days 31–60</span><h4>Launch & test</h4><p>Start search + social ads with small budgets, post daily, A/B test headlines and creatives, follow up every lead within 5 minutes.</p></div>
+        <div><span>Days 61–75</span><h4>Optimise</h4><p>Cut ads above target CPA, double down on winners, retarget site visitors, improve the landing-page conversion rate.</p></div>
+        <div><span>Days 76–90</span><h4>Scale & report</h4><p>Raise budgets 20% at a time on winning campaigns, add lookalike audiences, launch referrals, present the 90-day report.</p></div>
+      </div>
+      <p class="note">SMART goal example: <i>“Get 300 qualified leads at under ₹150 each from Google + Meta ads in 90 days.”</i></p>
+    </div>
+  </section>
+
+  <!-- 5 KPIs -->
+  <section id="kpis" class="stage tall" data-station="5">
+    <div class="panel left wide">
+      <p class="eyebrow">05 · Measure everything</p>
+      <h2>The numbers that matter</h2>
+      <div class="kpi-grid">
+        <div><b>CTR</b><code>clicks ÷ impressions × 100</code><p>Is the ad interesting?</p></div>
+        <div><b>CPC</b><code>spend ÷ clicks</code><p>Cost of each visitor.</p></div>
+        <div><b>CPM</b><code>spend ÷ impressions × 1000</code><p>Cost of reach.</p></div>
+        <div><b>Conversion rate</b><code>conversions ÷ clicks × 100</code><p>Does the page convince?</p></div>
+        <div><b>CPL / CPA</b><code>spend ÷ leads (or sales)</code><p>Cost per result.</p></div>
+        <div><b>ROAS</b><code>revenue ÷ ad spend</code><p>₹ back for every ₹1.</p></div>
+        <div><b>ROI</b><code>(profit − cost) ÷ cost × 100</code><p>True profitability.</p></div>
+        <div><b>CAC</b><code>total marketing cost ÷ new customers</code><p>Cost to win a customer.</p></div>
+        <div><b>LTV</b><code>avg order × orders/year × years</code><p>Lifetime value; aim LTV ≥ 3× CAC.</p></div>
+        <div><b>Engagement rate</b><code>interactions ÷ reach × 100</code><p>Does content resonate?</p></div>
+      </div>
+      <div class="calc" id="calc">
+        <h3>🧮 Campaign ROI calculator</h3>
+        <div class="calc-in">
+          <label>Ad budget (₹)<input type="number" id="cBudget" value="50000" min="0"></label>
+          <label>CPC (₹)<input type="number" id="cCpc" value="12" min="0.1" step="0.1"></label>
+          <label>Conversion rate (%)<input type="number" id="cCr" value="3" min="0" step="0.1"></label>
+          <label>Average order value (₹)<input type="number" id="cAov" value="1500" min="0"></label>
+          <label>Profit margin (%)<input type="number" id="cMargin" value="40" min="0" max="100"></label>
+        </div>
+        <div class="calc-out" id="calcOut"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 BUDGET -->
+  <section id="budget" class="stage" data-station="6">
+    <div class="panel right">
+      <p class="eyebrow">06 · Where the money goes</p>
+      <h2>Sample monthly budget: ₹1,00,000</h2>
+      <p>A starting split for a small business selling online. Adjust each month based on which channel delivers the lowest cost per customer.</p>
+      <ul class="budget-list" id="budgetList"></ul>
+      <p class="note">Rule of thumb: keep ~10% for testing new channels and creatives — that is how future winners are found.</p>
+    </div>
+  </section>
+
+  <!-- 7 CAMPAIGN -->
+  <section id="campaign" class="stage tall" data-station="7">
+    <div class="panel left wide">
+      <p class="eyebrow">07 · Putting it together</p>
+      <h2>Sample campaign: “GlowLeaf Organics”</h2>
+      <p class="muted">A fictional skincare brand in Pune, used to show how the pieces connect. Figures are illustrative.</p>
+      <div class="case">
+        <div><h4>🎯 Goal</h4><p>Grow online orders from 120 to 400 per month in 90 days at a cost per acquisition below ₹350.</p></div>
+        <div><h4>👤 Persona</h4><p>“Neha, 27” — working professional, scrolls Instagram at night, cares about natural ingredients, buys after reading reviews.</p></div>
+        <div><h4>🧭 Funnel plan</h4><p><b>Awareness:</b> 3 Reels/week + 6 micro-influencers. <b>Interest:</b> “skin-type quiz” lead magnet. <b>Consideration:</b> retargeting with reviews & before/after. <b>Conversion:</b> first-order 15% code, WhatsApp help. <b>Loyalty:</b> refill reminders by email at day 45.</p></div>
+        <div><h4>📅 Content calendar (week)</h4><p>Mon tip carousel · Tue Reel (routine) · Wed customer review · Thu Reel (ingredient story) · Fri offer post · Sat creator collab · Sun Q&amp;A story.</p></div>
+      </div>
+      <div class="results">
+        <div><b>3.1×</b><span>ROAS</span></div><div><b>₹312</b><span>CPA</span></div><div><b>418</b><span>orders / month</span></div><div><b>2.4%</b><span>site conversion</span></div>
+      </div>
+      <h3>Tools used</h3>
+      <ul class="tags tools"><li>Google Analytics 4</li><li>Google Search Console</li><li>Google Ads</li><li>Meta Business Suite</li><li>Canva</li><li>Semrush / Ahrefs</li><li>Mailchimp / Brevo</li><li>WhatsApp Business</li><li>Looker Studio</li><li>Buffer / Metricool</li></ul>
+    </div>
+  </section>
+
+  <!-- 8 CLOSE -->
+  <section id="close" class="stage" data-station="8">
+    <div class="panel center">
+      <p class="eyebrow">08 · Summary</p>
+      <h2>The digital marketing flywheel</h2>
+      <p class="lead">Attract with content and ads → convert with a great landing page and fast follow-up → delight so customers return and refer → measure, learn and reinvest. Every turn makes the next one cheaper.</p>
+      <ul class="flywheel"><li>Attract</li><li>Engage</li><li>Convert</li><li>Delight</li><li>Measure</li></ul>
+      <div class="author">
+        <div class="avatar"><img src="assets/author.jpg" alt="Rahul Singh Rajput" onerror="this.remove()"><span>RS</span></div>
+        <div><p class="eyebrow" style="margin:0">Project by</p><h3>Rahul Singh Rajput</h3><p class="muted small" id="authorRole">Digital Marketing</p><a href="https://github.com/Rahul09com" target="_blank" rel="noopener">github.com/Rahul09com</a></div>
+      </div>
+      <p class="muted small">Project files: <a href="docs/strategy.md">strategy document</a> · <a href="docs/glossary.md">glossary</a> · <a href="README.md">README</a></p>
+    </div>
+  </section>
+</main>
+<footer>Digital Marketing 3D · A project by Rahul Singh Rajput · Built with Three.js</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
