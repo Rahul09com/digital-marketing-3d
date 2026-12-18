@@ -4,7 +4,7 @@ An interactive, scroll-driven 3D website that explains digital marketing from st
 
 **Live demo:** https://rahul09com.github.io/digital-marketing-3d/
 
-**Project by:** Rahul Singh Rajput ([@Rahul09com](https://github.com/Rahul09com))
+**Project by:** Rahul Singh Rajput · [LinkedIn](https://www.linkedin.com/in/rahul-singh-rajput-digital-marketing/) · [GitHub](https://github.com/Rahul09com)
 
 ## What's inside
 
